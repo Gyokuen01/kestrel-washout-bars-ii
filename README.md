@@ -14,9 +14,9 @@ bot's orders at the next bar's open.
 
 - **Washout sleeve (main):** buy a symbol that sits at least 6% below
   the highest close of the last 36 hourly bars, deepest drawdown first,
-  up to four positions at roughly 24% of equity each. Leave on a +5%
-  bounce, a trailing give-back after +3%, a -7% hard stop, or a 24-bar
-  time stop, then cool down for 4 bars before re-entering that symbol.
+  up to four positions at roughly 24% of equity each. Leave on a +4%
+  bounce, a trailing give-back after +3%, a -5% hard stop, or a 30-bar
+  time stop, then cool down for 2 bars before re-entering that symbol.
 - **Trend sleeve:** only when nothing has washed out and at least five
   of the seven symbols are rising over 24 bars does the bot join the
   strongest uptrends (24-bar return at least +5%), so a steadily rising

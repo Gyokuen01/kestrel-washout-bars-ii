@@ -60,12 +60,12 @@ const MIN_HISTORY = 12; // never judge a washout on less history than this
 const WASHOUT_DD = -0.06; // entry: at least 6% below the lookback high
 const MAX_POSITIONS = 4; // 4 x ~24% keeps the book near fully invested
 const WEIGHT = 0.24; // per-position share of equity (cap is 25%)
-const TAKE_PROFIT = 0.05; // leave after a 5% bounce
-const STOP_LOSS = -0.07; // hard stop if the washout keeps washing out
+const TAKE_PROFIT = 0.04; // leave after a 4% bounce
+const STOP_LOSS = -0.05; // hard stop if the washout keeps washing out
 const TRAIL_ARM = 0.03; // once up 3%, protect the bounce...
 const TRAIL_EXIT = 0.01; // ...and leave if it fades back to +1%
-const MAX_HOLD = 24; // time stop: one day, then the thesis is stale
-const COOLDOWN = 4; // bars to wait before re-entering a symbol we left
+const MAX_HOLD = 30; // time stop: past a day, the thesis is stale
+const COOLDOWN = 2; // bars to wait before re-entering a symbol we left
 
 // Trend sleeve: only a broad, strong uptrend earns momentum exposure.
 const TREND_RET24 = 0.05;
